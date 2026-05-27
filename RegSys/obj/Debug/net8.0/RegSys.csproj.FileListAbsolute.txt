@@ -1,0 +1,14 @@
+C:\Users\ivans\source\repos\RegSys\RegSys\bin\Debug\net8.0\RegSys.exe
+C:\Users\ivans\source\repos\RegSys\RegSys\bin\Debug\net8.0\RegSys.deps.json
+C:\Users\ivans\source\repos\RegSys\RegSys\bin\Debug\net8.0\RegSys.runtimeconfig.json
+C:\Users\ivans\source\repos\RegSys\RegSys\bin\Debug\net8.0\RegSys.dll
+C:\Users\ivans\source\repos\RegSys\RegSys\bin\Debug\net8.0\RegSys.pdb
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\RegSys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\RegSys.AssemblyInfoInputs.cache
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\RegSys.AssemblyInfo.cs
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\RegSys.csproj.CoreCompileInputs.cache
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\RegSys.dll
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\refint\RegSys.dll
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\RegSys.pdb
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\RegSys.genruntimeconfig.cache
+C:\Users\ivans\source\repos\RegSys\RegSys\obj\Debug\net8.0\ref\RegSys.dll

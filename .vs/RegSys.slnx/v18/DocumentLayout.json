@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ivans\\source\\repos\\RegSys\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B3B5E0-C854-4BC6-A414-B1C04240F918}|RegSys.Tests\\RegSys.Tests.csproj|c:\\users\\ivans\\source\\repos\\regsys\\regsys.tests\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B3B5E0-C854-4BC6-A414-B1C04240F918}|RegSys.Tests\\RegSys.Tests.csproj|solutionrelative:regsys.tests\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2B3B5E0-C854-4BC6-A414-B1C04240F918}|RegSys.Tests\\RegSys.Tests.csproj|c:\\users\\ivans\\source\\repos\\regsys\\regsys.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2B3B5E0-C854-4BC6-A414-B1C04240F918}|RegSys.Tests\\RegSys.Tests.csproj|solutionrelative:regsys.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54005617-DD26-49C0-B823-5F8A5CEBF188}|RegSys\\RegSys.csproj|c:\\users\\ivans\\source\\repos\\regsys\\regsys\\reg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54005617-DD26-49C0-B823-5F8A5CEBF188}|RegSys\\RegSys.csproj|solutionrelative:regsys\\reg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54005617-DD26-49C0-B823-5F8A5CEBF188}|RegSys\\RegSys.csproj|c:\\users\\ivans\\source\\repos\\regsys\\regsys\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54005617-DD26-49C0-B823-5F8A5CEBF188}|RegSys\\RegSys.csproj|solutionrelative:regsys\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\RegSys\\RegSys.Tests\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "RegSys.Tests\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\RegSys\\RegSys.Tests\\MSTestSettings.cs",
+              "RelativeToolTip": "RegSys.Tests\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:50:30.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reg.cs",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\RegSys\\RegSys\\Reg.cs",
+              "RelativeDocumentMoniker": "RegSys\\Reg.cs",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\RegSys\\RegSys\\Reg.cs",
+              "RelativeToolTip": "RegSys\\Reg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:49:58.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\RegSys\\RegSys.Tests\\Test1.cs",
+              "RelativeDocumentMoniker": "RegSys.Tests\\Test1.cs",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\RegSys\\RegSys.Tests\\Test1.cs",
+              "RelativeToolTip": "RegSys.Tests\\Test1.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:43:19.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\RegSys\\RegSys\\Program.cs",
+              "RelativeDocumentMoniker": "RegSys\\Program.cs",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\RegSys\\RegSys\\Program.cs",
+              "RelativeToolTip": "RegSys\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:42:34.033Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

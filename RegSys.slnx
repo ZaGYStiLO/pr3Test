@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RegSys.Tests/RegSys.Tests.csproj" />
+  <Project Path="RegSys/RegSys.csproj" />
+</Solution>
